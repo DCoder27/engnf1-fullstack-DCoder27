@@ -8,11 +8,11 @@ The repository is a monorepo with a React/Vite frontend and a Node.js/Express/Mo
 
 ## 2. Live links
 
-- Frontend: not deployed yet
-- Backend health endpoint: not deployed yet
+- Frontend: <https://triagesync-web-eight.vercel.app>
+- Backend health endpoint: <https://triagesync-api.vercel.app/api/health>
 - GitHub: <https://github.com/DCoder27/engnf1-fullstack-DCoder27>
 
-Deployment is the remaining submission task. The local application is fully runnable using the instructions below.
+The application is deployed, and it is also fully runnable locally using the instructions below.
 
 ## 3. Seeded credentials
 
@@ -174,7 +174,7 @@ Supporting session endpoints are `POST /auth/refresh` and `POST /auth/logout`; `
 
 ## 10. Known limitations
 
-- Live frontend/backend deployment URLs are not configured yet.
+- The backend health endpoint checks API availability but does not perform a database-readiness check.
 - The access token is refreshed when the application starts, but the shared API client does not yet retry a request automatically after a mid-session 401.
 - Resource-name option lists used by booking/admin helpers currently load the first resource page; IDs remain visible as a fallback when a resource is outside that page or inactive.
 - Ticket re-import expects the user to select a local JSON array or an object shaped as `{ "tickets": [...] }`; it does not store uploaded feed files.
