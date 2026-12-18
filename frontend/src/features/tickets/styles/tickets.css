@@ -1,6 +1,6 @@
 .tickets-page {
   display: grid;
-  gap: 1.4rem;
+  gap: 1.5rem;
   padding-top: 2.5rem;
   padding-bottom: 4rem;
 }
@@ -9,6 +9,8 @@
   display: flex;
   align-items: end;
   justify-content: space-between;
+  gap: 2rem;
+  padding: 1rem 0 0.5rem;
 }
 
 .tickets-heading__eyebrow {
@@ -25,7 +27,9 @@
 
 .tickets-heading h1 {
   margin: 0.3rem 0 0;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  letter-spacing: -0.055em;
+  line-height: 1;
 }
 
 .tickets-heading p {
@@ -42,7 +46,8 @@
   border-radius: 999px;
   padding: 0.5rem 0.75rem;
   color: var(--on-dark-muted);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--page-bg-raised);
+  box-shadow: var(--shadow-dark-inset);
   font-size: 0.8rem;
 }
 
@@ -98,12 +103,14 @@
   display: grid;
   gap: 0.35rem;
   overflow: hidden;
-  padding: 1.15rem;
+  min-height: 7.5rem;
+  align-content: end;
+  padding: 1.25rem;
   border: 0;
-  border-radius: 1rem;
+  border-radius: 1.3rem;
   background: var(--surface);
   color: var(--ink);
-  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.16);
+  box-shadow: var(--shadow-sm);
 }
 
 .stat-card::before {
@@ -137,12 +144,12 @@
   grid-template-columns: minmax(220px, 2fr) repeat(3, minmax(130px, 1fr)) auto;
   gap: 0.75rem;
   padding: 1rem;
-  border: 1px solid var(--dark-border);
-  border-radius: 1rem;
-  background: rgba(255, 255, 255, 0.055);
+  border: 0;
+  border-radius: 1.25rem;
+  background: var(--page-bg-raised);
   color: var(--on-dark);
   align-items: end;
-  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.14);
+  box-shadow: var(--shadow-dark-raised);
 }
 
 .ticket-filter {
@@ -169,11 +176,12 @@
 .review-form select {
   width: 100%;
   min-height: 2.6rem;
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
+  border: 0;
+  border-radius: 0.75rem;
   padding: 0.55rem 0.65rem;
   color: var(--ink);
   background: #ffffff;
+  box-shadow: var(--shadow-light-inset);
 }
 
 .ticket-reset,
@@ -181,7 +189,7 @@
 .review-form button {
   min-height: 2.6rem;
   border: 1px solid var(--border);
-  border-radius: 0.5rem;
+  border-radius: 0.75rem;
   padding: 0 0.85rem;
   background: var(--surface);
   cursor: pointer;
@@ -205,10 +213,10 @@
 .ticket-detail {
   min-width: 0;
   border: 0;
-  border-radius: 1.1rem;
+  border-radius: 1.4rem;
   background: var(--surface);
   color: var(--ink);
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+  box-shadow: var(--shadow-lg);
 }
 
 .ticket-queue__summary {
@@ -230,7 +238,7 @@
   width: 100%;
   border: 0;
   border-bottom: 1px solid var(--border);
-  padding: 1.05rem 1.1rem;
+  padding: 1.15rem 1.2rem;
   text-align: left;
   color: var(--ink);
   background: var(--surface);
@@ -239,7 +247,11 @@
 
 .ticket-list-item:hover,
 .ticket-list-item.is-selected {
-  background: var(--accent-soft);
+  background: var(--surface-soft);
+}
+
+.ticket-list-item:hover {
+  transform: translateX(2px);
 }
 
 .ticket-list-item.is-selected {
@@ -307,7 +319,7 @@
 .ticket-body {
   padding: 1rem;
   border-radius: 0.65rem;
-  color: var(--on-dark);
+  color: var(--on-ink);
   background: var(--ink);
   line-height: 1.6;
   overflow-wrap: anywhere;
@@ -322,9 +334,10 @@
 
 .ticket-facts div {
   padding: 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
-  background: rgba(11, 11, 12, 0.025);
+  border: 0;
+  border-radius: 0.8rem;
+  background: var(--surface-soft);
+  box-shadow: var(--shadow-light-inset);
 }
 
 .ticket-facts dt {
@@ -344,10 +357,11 @@
   gap: 0.75rem;
   margin-top: 1.25rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  border-radius: 0.75rem;
+  border-top: 0;
+  border-radius: 1rem;
   padding: 1rem;
-  background: rgba(11, 11, 12, 0.025);
+  background: var(--surface-soft);
+  box-shadow: var(--shadow-light-inset);
 }
 
 .review-form h3 {

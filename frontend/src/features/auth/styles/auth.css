@@ -2,25 +2,60 @@
   display: grid;
   min-height: 100vh;
   place-items: center;
-  padding: 1.25rem;
+  padding: 2rem 1.25rem;
   background:
-    radial-gradient(circle at top left, rgba(255, 255, 255, 0.08), transparent 34rem),
-    radial-gradient(circle at bottom right, rgba(198, 244, 50, 0.18), transparent 30rem),
+    radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.88), transparent 32rem),
+    radial-gradient(circle at 85% 90%, rgba(201, 255, 61, 0.18), transparent 32rem),
     var(--page-bg);
 }
 .auth-card {
-  width: min(430px, 100%);
-  padding: 2rem;
-  border: 1px solid var(--border);
-  border-radius: 1rem;
+  position: relative;
+  width: min(460px, 100%);
+  overflow: hidden;
+  padding: 2.25rem;
+  border: 0;
+  border-radius: 1.7rem;
   background: var(--surface);
   color: var(--ink);
-  box-shadow: 0 1rem 2.5rem rgba(11, 11, 12, 0.12);
+  box-shadow: 18px 18px 40px rgba(91, 109, 99, 0.3), -18px -18px 40px rgba(255, 255, 255, 0.94);
+}
+
+.auth-card::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: var(--accent);
+  content: "";
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+}
+
+.auth-brand span {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: var(--accent);
+  box-shadow: 5px 5px 12px rgba(104, 121, 112, 0.32), -5px -5px 12px #ffffff;
+  font-size: 0.72rem;
+  font-weight: 900;
+}
+
+.auth-brand strong {
+  font-size: 1rem;
 }
 
 .auth-card h1 {
   margin: 0;
-  font-size: clamp(1.7rem, 5vw, 2.2rem);
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
   color: var(--ink);
 }
 
@@ -48,26 +83,34 @@
 
 .auth-field input {
   width: 100%;
-  min-height: 2.8rem;
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
+  min-height: 3.15rem;
+  border: 0;
+  border-radius: 0.7rem;
   padding: 0.7rem 0.8rem;
   color: var(--ink);
-  background: #ffffff;
+  background: var(--surface);
+  box-shadow: var(--shadow-light-inset);
 }
 
 .auth-field input:focus {
-  border-color: var(--accent);
+  box-shadow: var(--shadow-light-inset), 0 0 0 2px var(--accent-strong);
 }
 
 .auth-submit {
-  min-height: 2.8rem;
+  min-height: 3.15rem;
   border: 0;
-  border-radius: 0.55rem;
+  border-radius: 0.7rem;
   color: #ffffff;
   background: var(--ink);
+  box-shadow: 6px 6px 14px rgba(99, 113, 106, 0.35), -5px -5px 12px #ffffff;
   font-weight: 750;
   cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.6rem;
+  }
 }
 
 .auth-submit:disabled {

@@ -34,6 +34,10 @@ export function LoginPage() {
   return (
     <main className="auth-page">
       <section className="auth-card" aria-labelledby="login-heading">
+        <div className="auth-brand" aria-label="TriageSync">
+          <span aria-hidden="true">TS</span>
+          <strong>TriageSync</strong>
+        </div>
         <h1 id="login-heading">Welcome to TriageSync</h1>
         <p className="auth-card__intro">
           Sign in to review support tickets and manage resource bookings.

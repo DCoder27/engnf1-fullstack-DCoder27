@@ -1,6 +1,6 @@
 .my-bookings-page {
   display: grid;
-  gap: 1.25rem;
+  gap: 1.5rem;
   padding-top: 2.5rem;
   padding-bottom: 4rem;
 }
@@ -10,7 +10,7 @@
   justify-content: space-between;
   align-items: end;
   gap: 2rem;
-  padding: 1.5rem 0 1rem;
+  padding: 1rem 0 0.75rem;
 }
 
 .my-bookings-hero > div:first-child > span {
@@ -54,10 +54,11 @@
   justify-content: space-between;
   align-items: end;
   gap: 1rem;
-  border: 1px solid var(--dark-border);
-  border-radius: 1rem;
+  border: 0;
+  border-radius: 1.25rem;
   padding: 1rem;
-  background: rgba(255, 255, 255, 0.055);
+  background: var(--page-bg-raised);
+  box-shadow: var(--shadow-dark-raised);
 }
 
 .my-bookings-toolbar label {
@@ -70,11 +71,12 @@
 
 .my-bookings-toolbar select {
   min-height: 2.7rem;
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
+  border: 0;
+  border-radius: 0.75rem;
   padding: 0.55rem 0.7rem;
   color: var(--ink);
   background: var(--surface);
+  box-shadow: var(--shadow-light-inset);
   font: inherit;
 }
 
@@ -85,17 +87,25 @@
 
 .my-bookings-list {
   display: grid;
-  gap: 0.85rem;
+  gap: 1rem;
 }
 
 .my-booking-card {
   display: grid;
   grid-template-columns: 5rem 1fr;
   overflow: hidden;
-  border-radius: 1rem;
+  border: 1px solid transparent;
+  border-radius: 1.4rem;
   color: var(--ink);
   background: var(--surface);
-  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.18);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.my-booking-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-strong);
+  box-shadow: var(--shadow-lg);
 }
 
 .my-booking-card__date {
@@ -104,7 +114,8 @@
   justify-items: center;
   gap: 0.1rem;
   color: var(--ink);
-  background: var(--accent);
+  background: linear-gradient(145deg, #ddff73, var(--accent-strong));
+  box-shadow: inset -5px -5px 12px rgba(91, 125, 12, 0.25), inset 5px 5px 12px rgba(255, 255, 255, 0.45);
 }
 
 .my-booking-card__date strong {
@@ -209,7 +220,7 @@
   gap: 1rem;
   border-radius: 0.65rem;
   padding: 0.85rem;
-  color: var(--on-dark);
+  color: var(--on-ink);
   background: var(--ink);
 }
 

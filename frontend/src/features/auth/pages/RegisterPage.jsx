@@ -37,6 +37,10 @@ export function RegisterPage() {
   return (
     <main className="auth-page">
       <section className="auth-card" aria-labelledby="register-heading">
+        <div className="auth-brand" aria-label="TriageSync">
+          <span aria-hidden="true">TS</span>
+          <strong>TriageSync</strong>
+        </div>
         <h1 id="register-heading">Create your account</h1>
         <p className="auth-card__intro">
           Registration creates a standard user account. Admin roles cannot be
